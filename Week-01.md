@@ -1,5 +1,5 @@
 #### Week 1 - August 27
-##### Assignment 1:
+##### Assignment 1: Hollis Frampton Response
 * Rebecca - [My Great Blog Post](https://www.criterion.com/current/posts/2264-a-lecture)
 * Brian
 * Andy
