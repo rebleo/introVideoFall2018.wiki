@@ -1,6 +1,6 @@
 #### Week 1 - August 27
 ##### Assignment 1: Hollis Frampton Response
-* Professor Leopold - this is what i thought of the reading. it was great. i am making a really important and well thought out arguement. i am editing my writing for spelling and graammer. issues///asd;lfjadl;fjas;lfjas;ldjasl;djafs;
+* Professor Leopold - [My Great Blog Post](http://oldobjectsnewideas.com/ive/week1.pdf) - (this is actually the notes from class but you know, got to click to know for sure ;))
 
 * Brian
 * Andy
