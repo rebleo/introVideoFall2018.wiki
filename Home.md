@@ -7,7 +7,7 @@ Student Blogs:
 * Andy
 * Kareem
 * Menggian
-* Liela
+* **Liela** [This text was very interesting.  Firstly, the writing style is very different from what I'm used to reading, I was expecting to see article form texts and then I was surprised to see more of a play style format.
 * Aksana
 * Kwan Yuk
 * Hoi Wa
