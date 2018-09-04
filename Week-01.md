@@ -7,7 +7,7 @@
 * Kareem
 * Menggian——[My Blog Post]
 (http://angelagao62home.wordpress.com) -(this is my week 1 ,Assignment 1: Hollis Frampton Response;))
-* Liela
+* Liela (https://artsyfartsyliela.wordpress.com )
 * Aksana
 * Kwan Yuk
 * Hoi Wa
