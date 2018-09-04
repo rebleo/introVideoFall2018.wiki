@@ -23,4 +23,4 @@
 * Xiao —— [Response to Hollis Frampton "A Lecture"](https://xxlizzaha.wordpress.com/)
 
 *Armin Haque - http://arminhaque.home.blog/2018/09/04/a-lecture/
-* Jocelyn Quito - [test](https://wordpress.com/post/jocelynquito.home.blog/10)
+* Jocelyn Quito
