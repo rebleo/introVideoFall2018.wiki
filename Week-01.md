@@ -8,7 +8,7 @@
 * Menggian——[My Blog Post]
 (http://angelagao62home.wordpress.com) -(this is my week 1 ,Assignment 1: Hollis Frampton Response;))
 * Liela (https://artsyfartsyliela.wordpress.com )
-* Aksana
+* Aksana https://www.anikova.com/blog/hollis-frampton-a-lecture
 * Kwan Yuk
 * Hoi Wa https://medium.com/@rubyman/a-lecture-by-hollis-frampton-eb3ee80ef6af
 * Carlos
