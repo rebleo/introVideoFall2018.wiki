@@ -19,5 +19,5 @@
 * Kevin
 * Jean Jungmi
 * Caleb
-* Hui Na - (huinazheng.wordpress.com)
+* Hui Na - (https://huinazheng.wordpress.com/)
 * Xiao —— [Response to Hollis Frampton "A Lecture"](https://xxlizzaha.wordpress.com/)
