@@ -5,7 +5,8 @@
 * Brian
 * Andy
 * Kareem
-* Menggian
+* Menggian——[My Blog Post]
+(http://angelagao62home.wordpress.com)-(this is my week 1 ,Assignment 1: Hollis Frampton Response;))
 * Liela
 * Aksana
 * Kwan Yuk
