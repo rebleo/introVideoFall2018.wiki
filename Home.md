@@ -3,7 +3,7 @@
 ###### Visit the [class website](http://introvideo.oldobjectsnewideas.com/)
 Student Blogs:
 * Professor Leopold - [My Great Blog](http://introvideo.oldobjectsnewideas.com)
-* Brian - [My Blog] (bnezzy.wordpress.com/2018/09/04/thoughts-on-hollis-framptons-a-lecture-script/)
+* Brian - [My Blog] (http://bnezzy.wordpress.com/2018/09/04/thoughts-on-hollis-framptons-a-lecture-script/)
 * Andy
 * Kareem
 * Menggian
