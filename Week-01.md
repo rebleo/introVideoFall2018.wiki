@@ -10,7 +10,7 @@
 * Liela (https://artsyfartsyliela.wordpress.com )
 * Aksana
 * Kwan Yuk
-* Hoi Wa
+* Hoi Wa https://medium.com/@rubyman/a-lecture-by-hollis-frampton-eb3ee80ef6af
 * Carlos
 * Sneha
 * Rene
