@@ -2,8 +2,8 @@
 ##### This is where you will be able to post links to your homework assignments and be able to see your classmates work. We'll need to learn a little mark down in order to post properly. 
 ###### Visit the [class website](http://introvideo.oldobjectsnewideas.com/)
 Student Blogs:
-* Professor Leopold - [My Great Blog adfjad;lalksdja;ldkj](http://introvideo.oldobjectsnewideas.com)
-* Brian
+* Professor Leopold - [My Great Blog](http://introvideo.oldobjectsnewideas.com)
+* Brian - [My Blog] (bnezzy.wordpress.com/2018/09/04/thoughts-on-hollis-framptons-a-lecture-script/)
 * Andy
 * Kareem
 * Menggian
