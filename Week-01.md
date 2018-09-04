@@ -20,4 +20,4 @@
 * Jean Jungmi
 * Caleb
 * Hui Na
-* Xiao —— [Response to Hollis Frampton "A Lecture"](https://wordpress.com/types/feedback/xxlizzaha.wordpress.com)
+* Xiao —— [Response to Hollis Frampton "A Lecture"](https://wordpress.com/post/xxlizzaha.wordpress.com/9)
