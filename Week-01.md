@@ -21,3 +21,4 @@
 * Caleb
 * Hui Na - (https://huinazheng.wordpress.com/) https://huinazheng.wordpress.com/2018/09/04/repose-for-reading-a-lecture-by-hollis-frampton/
 * Xiao —— [Response to Hollis Frampton "A Lecture"](https://xxlizzaha.wordpress.com/)
+*Armin Haque - http://arminhaque.home.blog/2018/09/04/a-lecture/
