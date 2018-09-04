@@ -13,7 +13,7 @@
 * Hoi Wa https://medium.com/@rubyman/a-lecture-by-hollis-frampton-eb3ee80ef6af
 * Carlos
 * Sneha
-* Rene [Response to Hollis Frampton](https://wordpress.com/post/goodlookproductions.wordpress.com/21)
+* Rene ——  [Response to Hollis Frampton](https://wordpress.com/view/goodlookproductions.wordpress.com)
 * Samuel
 * Chenshuang
 * Kevin
