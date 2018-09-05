@@ -17,7 +17,6 @@
 * Samuel
 * Chenshuang
 * Kevin
-* Jean Jungmi
 * Caleb
 * Hui Na - 
 * Xiao 
