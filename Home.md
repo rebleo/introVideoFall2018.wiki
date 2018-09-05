@@ -13,7 +13,7 @@ Student Blogs:
 * Hoi Wa
 * Carlos
 * Sneha
-* Rene
+* Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
 * Samuel
 * Chenshuang
 * Kevin
