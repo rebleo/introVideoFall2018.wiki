@@ -1,1 +1,0 @@
-https://wordpress.com/post/jmjeanshim.com/10
