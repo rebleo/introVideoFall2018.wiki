@@ -17,7 +17,7 @@ Student Blogs:
 * Samuel
 * Chenshuang
 * Kevin
-* Jean Jungmi 
+* Jean Jungmi https://wordpress.com/posts/jmjeanshim.com
 * Caleb
 * Hui Na
 * Xiao
