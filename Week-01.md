@@ -11,3 +11,6 @@
 * Kwan Yuk https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/
 
 *Sneha Menon https://wordpress.com/post/smenon2018.wordpress.com/12
+
+*MengQian Gao
+http://angelagao62home.wordpress.com
