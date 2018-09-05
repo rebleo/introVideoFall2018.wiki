@@ -3,4 +3,4 @@ https://wordpress.com/post/jmjeanshim.com/10
 
 * Armin http://arminhaque.home.blog/2018/09/04/a-lecture/
 
-* Kwan Yuk [ https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/ ]
+* Kwan Yuk https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/
