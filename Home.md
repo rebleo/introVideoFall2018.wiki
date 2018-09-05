@@ -18,6 +18,6 @@ Student Blogs:
 * Chenshuang
 * Kevin
 * Jean Jungmi https://wordpress.com/posts/jmjeanshim.com
-* Caleb
+* Caleb [Caleb's Blog](https://calebvideo.wordpress.com)
 * Hui Na
 * Xiao
