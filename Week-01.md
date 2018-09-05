@@ -1,3 +1,7 @@
+#### Week 01 - August 27
+
+#### Hollis Frampton Reading Response
+
 https://wordpress.com/post/jmjeanshim.com/10
 * Aksana https://www.anikova.com/blog/hollis-frampton-a-lecture
 
