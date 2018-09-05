@@ -2,7 +2,8 @@
 
 #### Hollis Frampton Reading Response
 
-* Jean (https://wordpress.com/post/jmjeanshim.com/10)
+* Jean https://wordpress.com/post/jmjeanshim.com/10
+
 * Aksana https://www.anikova.com/blog/hollis-frampton-a-lecture
 
 * Armin http://arminhaque.home.blog/2018/09/04/a-lecture/
