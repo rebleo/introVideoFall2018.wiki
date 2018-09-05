@@ -21,3 +21,4 @@ Student Blogs:
 * Caleb Yuan [Caleb's Blog](https://calebvideo.wordpress.com)
 * Hui Na
 * Xiao
+* Jocelyn
