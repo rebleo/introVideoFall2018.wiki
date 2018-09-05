@@ -9,7 +9,7 @@ Student Blogs:
 * Menggian
 * **Liela** 
 * Aksana [Blog](https://www.anikova.com/blog/)
-* Kwan Yuk
+* Kwan Yuk[Response to Hollis Frampton](https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/)
 * Hoi Wa
 * Carlos
 * Sneha
