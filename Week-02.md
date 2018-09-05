@@ -1,4 +1,8 @@
-* Rebecca
+### In Class Assignment
+* Jean [Photo Assignment](https://jmjeanshim.wordpress.com/2018/09/05/week-2-in-class-exercise/)
+
+
+### 
 * Brian
 * Andy
 * Kareem
