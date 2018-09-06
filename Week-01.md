@@ -17,4 +17,4 @@ http://angelagao62home.wordpress.com
 
 *Liela Hafez : https://artsyfartsyliela.wordpress.com
 
-*Xiao- [Response to Frampton](https://xxlizzaha.wordpress.com/）
+*Xiao- [Response to Frampton] ( https://xxlizzaha.wordpress.com/ )
