@@ -21,3 +21,6 @@
 * Hui Na - 
 * Xiao 
 * Armin Haque
+
+###
+Jean [Week 2 Response](https://wp.me/paezkX-k)
