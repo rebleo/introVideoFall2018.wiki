@@ -20,5 +20,5 @@
 * Xiao 
 * Armin Haque
 
-### 
-Jean [Week 2 Response](https://wp.me/paezkX-k)
+### Week 2 Response
+*[Jean](https://wp.me/paezkX-k)
