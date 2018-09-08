@@ -18,3 +18,5 @@ http://angelagao62home.wordpress.com
 *Liela Hafez : https://artsyfartsyliela.wordpress.com
 
 *Xiao - [Response to Frampton](https://xxlizzaha.wordpress.com/)
+
+* Hoi Wa https://rubyyman.wordpress.com/2018/09/08/a-lecture-by-hollis-frampton/
