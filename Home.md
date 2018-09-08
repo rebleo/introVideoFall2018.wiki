@@ -10,7 +10,7 @@ Student Blogs:
 * **Liela** 
 * Aksana [Blog](https://www.anikova.com/blog/)
 * Kwan Yuk[Response to Hollis Frampton](https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/)
-* Hoi Wa
+* Hoi Wa [Ruby's Blog](https://rubyyman.wordpress.com)
 * Carlos
 * Sneha https://smenon2018.wordpress.com/
 * Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
