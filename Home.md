@@ -6,7 +6,7 @@ Student Blogs:
 * Brian - [My Blog](http://bnezzy.wordpress.com/2018/09/04/thoughts-on-hollis-framptons-a-lecture-script/)
 * Andy
 * Kareem
-* Menggian
+* Menggian [My blog](http://angelagao62home.wordpress.com/) Response to Hollis Frampton
 * **Liela** 
 * Aksana [Blog](https://www.anikova.com/blog/)
 * Kwan Yuk[Response to Hollis Frampton](https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/)
