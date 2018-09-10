@@ -12,7 +12,7 @@ Student Blogs:
 * Kwan Yuk[Response to Hollis Frampton](https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/)
 * Hoi Wa [Ruby's Blog](https://rubyyman.wordpress.com)
 * Carlos
-* Sneha [Blog](smenon2018.wordpress.com)
+* Sneha [Blog](https://smenon2018.wordpress.com/2018/09/03/week-1-assignment-response-toa-lecture-by-hollis-frampton/)
 * Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
 * Samuel
 * Chenshuang
