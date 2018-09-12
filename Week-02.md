@@ -5,7 +5,7 @@
 * Andy
 * Kareem
 * Menggian[Photo Assignment and the response for the John Berger and Hess]
-(http://angelagao62.home.blog/2018/09/12/second-homework/)
+(http://angelagao62.home.blog/2018/09/12/second-homework-new/)
 * Liela
 * Aksana
 * Kwan Yuk
