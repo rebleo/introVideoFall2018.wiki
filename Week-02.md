@@ -11,7 +11,7 @@
 * Kwan Yuk
 * Hoi Wa 
 * Carlos
-* Sneha
+* Sneha [In class Photo Assignment] (https://smenon2018.wordpress.com/2018/09/15/in-class-photo-assignment-light/)
 * Rene 
 * Samuel
 * Chenshuang
