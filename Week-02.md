@@ -18,7 +18,7 @@
 * Kevin
 * Caleb
 * Hui Na 
-* Xiao 
+* Xiao  - [3 photos](https://xxlizzaha.wordpress.com/2018/09/23/in-class-assignment/)
 * Armin Haque
 
 ### Week 2 Response
