@@ -1,5 +1,4 @@
 #### Week 03 - September 25
-
 #### The Filmmaker's Eye + In the Blink of an Eye Response
 * Jean 
 * Brian
