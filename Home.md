@@ -15,7 +15,7 @@ Student Blogs:
 * Sneha [Blog](https://smenon2018.wordpress.com/2018/09/03/week-1-assignment-response-toa-lecture-by-hollis-frampton/)
 * Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
 * Samuel
-* Chenshuang
+* Chenshuang [My blog](https://chenshuangpucom.wordpress.com)
 * Kevin
 * Jean Jungmi - [Jean's Blog](https://wordpress.com/posts/jmjeanshim.com)
 * Caleb Yuan [Caleb's Blog](https://calebvideo.wordpress.com)
