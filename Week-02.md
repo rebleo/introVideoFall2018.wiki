@@ -27,4 +27,4 @@
 * Liela :( https://wordpress.com/post/artsyfartsyliela.wordpress.com/16  )
 * Hoi Wa [Response to Berger and Hess](https://rubyyman.wordpress.com/?p=59)
 * Jocelyn: [Response to Hess](https://jocelynquito.home.blog/2018/09/25/week-2-thoughts/)
-*Sneha: [Response to Berger and Hess] (smenon2018.wordpress.com/2018/09/25/response-to-berger-and-hess/)
+*Sneha: [Response to Berger and Hess](https://smenon2018.wordpress.com/2018/09/25/response-to-berger-and-hess/)
