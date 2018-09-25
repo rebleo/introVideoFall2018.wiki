@@ -18,7 +18,7 @@
 * Chenshuang [In class Photo Assignment](https://wordpress.com/post/chenshuangpucom.wordpress.com/16)
 * Kevin
 * Caleb
-* Hui Na 
+* Hui Na - https://wordpress.com/post/huinazheng.wordpress.com/37
 * Xiao  - [3 photos](https://xxlizzaha.wordpress.com/2018/09/23/in-class-assignment/)
 * Armin Haque
 
