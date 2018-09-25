@@ -7,7 +7,7 @@
 * Menggian[Photo Assignment and the response for the John Berger and Hess]
 (http://angelagao62.home.blog/2018/09/12/second-homework-new/)
 * Liela
-* Aksana
+* Aksana [Photo Assignment](https://www.anikova.com/blog/photo-assignment/)
 * Kwan Yuk
 * Ian-York Maxam [Berger/Hess Response] https://iym731011610.wordpress.com/2018/09/25/john-berger-amanda-hess-thoughts/
 * Hoi Wa 
