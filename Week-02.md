@@ -29,3 +29,4 @@
 * Jocelyn: [Response to Hess](https://jocelynquito.home.blog/2018/09/25/week-2-thoughts/)
 * Sneha: [Response to Berger and Hess](https://smenon2018.wordpress.com/2018/09/25/response-to-berger-and-hess/)
 * Xiao - [Response to Berger and Hess](https://xxlizzaha.wordpress.com/2018/09/25/response-to-berger-and-hess/)
+* Aksana [Response to Hess]https://www.anikova.com/blog/response-to-hess/)
