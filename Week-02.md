@@ -11,10 +11,10 @@
 * Kwan Yuk
 * Hoi Wa 
 * Carlos
-* Sneha [In class Photo Assignment] (https://smenon2018.wordpress.com/2018/09/15/in-class-photo-assignment-light/)
+* Sneha  [In class Photo Assignment](https://smenon2018.wordpress.com/2018/09/15/in-class-photo-assignment-light/)
 * Rene 
 * Samuel
-* Chenshuang
+* Chenshuang [In class Photo Assignment](https://wordpress.com/post/chenshuangpucom.wordpress.com/16)
 * Kevin
 * Caleb
 * Hui Na 
