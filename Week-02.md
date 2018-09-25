@@ -16,7 +16,7 @@
 * Rene 
 * Samuel
 * Chenshuang [In class Photo Assignment](https://wordpress.com/post/chenshuangpucom.wordpress.com/16)
-* Kevin [In Class Photo Assignment] (https://filmerkev.wordpress.com/2018/09/05/misc-photos/) 
+* Kevin [In Class Photo Assignment](https://filmerkev.wordpress.com/2018/09/05/misc-photos/) 
 * Caleb
 * Hui Na - https://wordpress.com/post/huinazheng.wordpress.com/37
 * Xiao  - [3 photos](https://xxlizzaha.wordpress.com/2018/09/23/in-class-assignment/)
@@ -30,4 +30,4 @@
 * Sneha: [Response to Berger and Hess](https://smenon2018.wordpress.com/2018/09/25/response-to-berger-and-hess/)
 * Xiao - [Response to Berger and Hess](https://xxlizzaha.wordpress.com/2018/09/25/response-to-berger-and-hess/)
 * Aksana [Response to Hess](https://www.anikova.com/blog/response-to-hess/)
-* Kevin [Response to Berger and Hess] (https://filmerkev.wordpress.com/2018/09/25/week-2-blog-post/)
+* Kevin [Response to Berger and Hess](https://filmerkev.wordpress.com/2018/09/25/week-2-blog-post/)
