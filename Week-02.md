@@ -9,6 +9,7 @@
 * Liela
 * Aksana
 * Kwan Yuk
+* Ian-York Maxam [Berger/Hess Response] https://iym731011610.wordpress.com/2018/09/25/john-berger-amanda-hess-thoughts/
 * Hoi Wa 
 * Carlos
 * Sneha  [In class Photo Assignment](https://smenon2018.wordpress.com/2018/09/15/in-class-photo-assignment-light/)
