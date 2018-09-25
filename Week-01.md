@@ -10,7 +10,7 @@
 
 * Kwan Yuk https://karina.home.blog/2018/09/05/response-to-a-lecture-hollis-frampton/
 
-*Sneha Menon https://wordpress.com/post/smenon2018.wordpress.com/12
+*Sneha Menon https://smenon2018.wordpress.com/2018/09/03/week-1-assignment-response-toa-lecture-by-hollis-frampton/
 
 *MengQian Gao
 http://angelagao62home.wordpress.com
