@@ -25,3 +25,4 @@
 *[Jean](https://wp.me/paezkX-k)
 * Liela :( https://wordpress.com/post/artsyfartsyliela.wordpress.com/16  )
 * Hoi Wa [Response to Berger and Hess](https://rubyyman.wordpress.com/?p=59)
+* Jocelyn: [Response to Hess](https://jocelynquito.home.blog/2018/09/25/week-2-thoughts/)
