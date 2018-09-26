@@ -16,7 +16,7 @@ Student Blogs:
 * Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
 * Samuel
 * Chenshuang [My blog](https://chenshuangpucom.wordpress.com)
-* Kevin
+* Kevin [My Blog](https://filmerkev.wordpress.com/author/filmerkev/)
 * Jean Jungmi - [Jean's Blog](https://wordpress.com/posts/jmjeanshim.com)
 * Caleb Yuan [Caleb's Blog](https://calebvideo.wordpress.com)
 * Hui Na
