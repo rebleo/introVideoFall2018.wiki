@@ -31,3 +31,4 @@
 * Xiao - [Response to Berger and Hess](https://xxlizzaha.wordpress.com/2018/09/25/response-to-berger-and-hess/)
 * Aksana [Response to Hess](https://www.anikova.com/blog/response-to-hess/)
 * Kevin [Response to Berger and Hess](https://filmerkev.wordpress.com/2018/09/25/week-2-blog-post/)
+* MengQian: [Response to Berger and Hess, i made a mistake by posting the response on the class assignment area. this is the Response (http://angelagao62.home.blog/2018/09/12/second-homework-new/)
