@@ -4,7 +4,7 @@
 * Brian
 * Andy
 * Kareem
-* MengQian    [ this is the Response and screenshots ](https://wordpress.com/post/angelagao62.home.blog/28)
+* MengQian    [ this is the Response and screenshots](http://angelagao62.home.blog)
 * Liela
 * Aksana
 * Kwan Yuk
