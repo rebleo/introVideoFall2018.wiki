@@ -14,7 +14,7 @@
 * Rene 
 * Samuel
 * Chenshuang
-* Kevin
+* Kevin [Response to Murch Text](https://filmerkev.wordpress.com/2018/10/02/week-3-blog-post/)
 * Caleb
 * Hui Na 
 * Xiao - [Response to Murch and screenshots](https://xxlizzaha.wordpress.com/2018/10/02/response-to-murch-and-screenshots/)
