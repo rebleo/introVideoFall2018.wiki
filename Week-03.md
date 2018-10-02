@@ -17,6 +17,6 @@
 * Kevin
 * Caleb
 * Hui Na 
-* Xiao - [response to Murch and screenshots](https://xxlizzaha.wordpress.com/2018/10/02/response-to-murch-and-screenshots/)
+* Xiao - [Response to Murch and screenshots](https://xxlizzaha.wordpress.com/2018/10/02/response-to-murch-and-screenshots/)
 * Armin Haque
 * Jocelyn 
