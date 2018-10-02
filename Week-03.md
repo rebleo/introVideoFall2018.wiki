@@ -18,5 +18,5 @@
 * Caleb
 * Hui Na 
 * Xiao - [Response to Murch and screenshots](https://xxlizzaha.wordpress.com/2018/10/02/response-to-murch-and-screenshots/)
-* Armin Haque
+* Armin Haque http://arminhaque.home.blog/2018/10/02/response-to-in-the-blink-of-an-eye/
 * Jocelyn 
