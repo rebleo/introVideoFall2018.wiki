@@ -8,9 +8,9 @@
 
 #### Assignment:
 * **Read**: [In the Blink of An Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) -- Walter Murch, p. 21-72 (pdf pages: 13-38)
-Do: Take the images from your storyboard assignment onto a timeline in Premiere. Add a soundtrack to your story. Export the video as 1920 x 1080 + upload it to Vimeo. Bring your classmate portrait footage to class next week.
+* Do: Take the images from your storyboard assignment onto a timeline in Premiere. Add a soundtrack to your story. Export the video as 1920 x 1080 + upload it to Vimeo. Bring your classmate portrait footage to class next week.
 
-#### Student Work:
+#### Storyboards w/ sound:
 * Jean 
 * Brian
 * Andy
