@@ -5,6 +5,7 @@
 * Intro to Adobe Premiere
 
 #### Exercise - Video Portraits
+[** Class Notes](http://oldobjectsnewideas.com/ive/week4.pdf)
 
 #### Assignment:
 * **Read**: [In the Blink of An Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) -- Walter Murch, p. 21-72 (pdf pages: 13-38)
