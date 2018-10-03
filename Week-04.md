@@ -8,10 +8,11 @@
 
 #### Assignment:
 * **Read**: [In the Blink of An Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) -- Walter Murch, p. 21-72 (pdf pages: 13-38)
-* Write a blog post of 1-3 paragraphs reflecting on the Walter Murch text. Relate one or more of his editing concepts to something you watched this week. Please take screen shots to illustrate your ideas. Post a link to your blog entry below.
+* Write a blog post of 1-3 paragraphs reflecting on the Walter Murch text. Relate one or more of his editing concepts to something you watched this week. Please take screen shots to illustrate your ideas. Post a link to your blog entry by your name [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-04#blog-entries--storyboards-w-sound).
 * **Do**: Take the images from your storyboard assignment onto a timeline in Premiere. Add a soundtrack to your story. Export the video as 1920 x 1080, upload it to [Vimeo](https://vimeo.com) + [post a link by your name below](https://github.com/rebleo/introVideoFall2018/wiki/Week-04#storyboards-w-sound). Bring your classmate portrait footage to our next class on October 16.
 
 #### Blog Entries + Storyboards w/ sound:
+* Example Student -- [My Great "In the Blink of an Eye Response"](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) + [My Storyboard w/ Sound Project](http://vimeo.com/234530159)
 * Jean 
 * Brian
 * Andy
