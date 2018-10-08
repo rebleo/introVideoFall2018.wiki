@@ -5,8 +5,8 @@
 * Hitchcock Screening + Narrative Editing
 
 #### Exercise - Video Portraits
-In your portrait pairs/groups create a project folder, upload your footage + import it into Adobe Premiere. Edit your footage into a  portrait of you + your classmate(s), at least 30 seconds screen time for each person. Find interesting moments, either visually or in the story they are telling. Feel free to mix sound from another piece of footage onto a particularly good visual moment. Be prepared to screen and discuss the finished portraits at the top of next class. 
+In your portrait pairs/groups create a project folder, upload your footage + import it into Adobe Premiere. Edit your footage into a  portrait of you + your classmate(s), at least 30 seconds screen time for each person. Find interesting moments, either visually or in the story they are telling. Feel free to mix sound from another piece of footage onto a particularly good visual moment. Export the piece at the proper aspect ratio + resolution. 
 
 #### Assignment:
-* Finish your video portraits. Upload to Vimeo and post a link below. 
+* Finish your video portraits. Upload to Vimeo and post a link below. Be prepared to screen and discuss the finished portraits at the top of next class. 
 * Watch:
