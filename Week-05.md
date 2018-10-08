@@ -1,5 +1,5 @@
 #### Week 05 - October 16
-#### Video Portrait Studio 
+#### The Cut - Sound + Vision
 * HW Discussion + Critique - Storyboards w/ Sound
 * 
 * Review: Intro to Adobe Premiere
