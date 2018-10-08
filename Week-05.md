@@ -5,6 +5,6 @@
 * Hitchcock Screening + Narrative Editing
 
 #### Exercise - Video Portraits
-In your portrait pairs/groups edit your footage into a short portrait of your classmates. 
+In your portrait pairs/groups edit your footage into a short portrait of you + your classmate(s). 
 
 #### Assignment:
