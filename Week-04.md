@@ -31,5 +31,5 @@
 * Kevin
 * Caleb
 * Hui Na 
-* Xiao  - [storyboard & sound project](https://vimeo.com/294589837)
+* Xiao  - [storyboard & sound project1](https://vimeo.com/294589837)+[storyboard & sound project2](https://vimeo.com/294885725)
 * Armin Haque
