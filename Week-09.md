@@ -1,1 +1,10 @@
-Week 09 - November 6
+#### Week 09 - November 13
+* 
+* 
+*
+
+#### Exercise:
+
+
+#### Assignment:
+* 
