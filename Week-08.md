@@ -1,1 +1,10 @@
-Week 08 - October 30
+#### Week 08 - November 6
+* 
+* 
+*
+
+#### Exercise
+
+
+#### Assignment:
+* 
