@@ -1,1 +1,9 @@
-Week 10 - November 13
+#### Week 10 - November 20
+* 
+* 
+*
+
+#### Exercise:
+
+#### Assignment:
+* 
