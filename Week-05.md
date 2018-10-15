@@ -1,6 +1,7 @@
 #### Week 05 - October 16
 #### The Cut - Sound + Vision
-* HW Discussion + Critique - Storyboards w/ Sound
+* HW Discussion - Murch Text
+* Critique - Storyboards w/ Sound
 * Lecture - Intro to Cinematography
 * Hitchcock Screening + Narrative Editing
 
