@@ -2,7 +2,7 @@
 #### The Cut - Sound + Vision
 * HW Discussion - Murch Text
 * Critique - Storyboards w/ Sound
-* Lecture - Intro to Cinematography
+* Lecture - Intro to Cinematography - Color
 * Hitchcock Screening + Narrative Editing
 
 #### Exercise - Video Portraits
