@@ -1,4 +1,5 @@
 #### Week 03 - September 25
+#### Week 03 [WebPage](http://introvideo.oldobjectsnewideas.com/2018/08/18/week-03/)
 #### The Filmmaker's Eye + In the Blink of an Eye Response
 * Jean 
 * Brian
