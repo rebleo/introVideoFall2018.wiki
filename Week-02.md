@@ -1,6 +1,7 @@
-### Week 02 - September 4
-### [Week 02 Webpage](http://introvideo.oldobjectsnewideas.com/2018/08/18/week-02/)
-### In Class Assignment
+#### Week 02 - September 4
+#### [Week 02 Webpage](http://introvideo.oldobjectsnewideas.com/2018/08/18/week-02/)
+
+#### In Class Assignment
 
 * Jean [Photo Assignment](https://jmjeanshim.wordpress.com/2018/09/05/week-2-in-class-exercise/)
 * Brian
