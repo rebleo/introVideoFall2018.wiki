@@ -26,7 +26,7 @@
 * Kwan Yuk
 * Hoi Wa 
 * Carlos
-* Sneha https://vimeo.com/295312970
+* Sneha [storyboard & sound project] (https://vimeo.com/295312970)+[response to In the Blink of the Eye]
 * Rene 
 * Samuel
 * Chenshuang
