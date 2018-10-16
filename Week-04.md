@@ -26,11 +26,11 @@
 * Kwan Yuk
 * Hoi Wa 
 * Carlos
-* Sneha [storyboard & sound project] (https://vimeo.com/295312970)+[response to In the Blink of the Eye]
+* Sneha [storyboard & sound project] (https://vimeo.com/295312970)+ [response to In the Blink of the Eye] (https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/)
 * Rene 
 * Samuel
 * Chenshuang
-* Kevin [In the Blink of An Eye response](https://filmerkev.wordpress.com/2018/10/16/week-4-blog-post/) + [My Storyboard & Sound Project](https://vimeo.com/294837557)
+* Kevin
 * Caleb
 * Hui Na - storyboard & Sound project - https://vimeo.com/295311106
 * Xiao  - [storyboard & sound project1](https://vimeo.com/294589837)+[storyboard & sound project2](https://vimeo.com/294885725)+[Response to In the blink of the Eye](https://xxlizzaha.wordpress.com/2018/10/16/response-to-in-the-blink-of-an-eye-and-screenshots/)
