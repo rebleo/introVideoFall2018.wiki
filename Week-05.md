@@ -11,6 +11,6 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 #### Assignment:
 * Finish your video portraits. Upload to Vimeo and post a link [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-05#video-portraits). Be prepared to screen and discuss the finished portraits at the top of next class. 
 * Watch:
-* Do: Go to [B+H](https://www.bhphotovideo.com/) - Physically go to the store on 9th Ave + 34th Street.  Give yourself at least an hour to explore the store. Find one item you are interested in, document it + write about why you would like to use that piece of equipment or ideas it gives you for a DIY version of it. 
+* Do: Go to [B+H](https://www.bhphotovideo.com/) - Physically go to the store on 9th Ave + 34th Street.  Give yourself at least an hour to explore the ENTIRE store. Find one item you are interested in, document it + write about why you would like to use that piece of equipment or ideas it gives you for a DIY version of it. 
 
 #### Video Portraits:
