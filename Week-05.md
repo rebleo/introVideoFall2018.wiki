@@ -15,3 +15,23 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 #### Video Portraits:
 
 #### B+H Blog Posts:
+* Brian
+* Andy
+* Armin
+* Menggian
+* Liela
+* Aksana
+* Kwan Yuk
+* Hoi Wa
+* Ruby
+* Ian 
+* Nacho
+* Sneha
+* Rene
+* Chenshuang
+* Jocelyn
+* Kevin
+* Jean
+* Caleb
+* Hui Na
+* Xiao
