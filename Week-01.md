@@ -1,4 +1,5 @@
 #### Week 01 - August 27
+#### Week 01 [Webpage](http://introvideo.oldobjectsnewideas.com/2018/08/18/week-01/)
 
 #### Hollis Frampton Reading Response
 
