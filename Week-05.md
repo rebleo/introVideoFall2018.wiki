@@ -14,3 +14,5 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Do: Go to [B+H](https://www.bhphotovideo.com/) - Physically go to the store on 9th Ave + 34th Street.  Give yourself at least an hour to explore the ENTIRE store. Find one item you are interested in, document it + write about why you would like to use that piece of equipment or ideas it gives you for a DIY version of it. 
 
 #### Video Portraits:
+
+#### B+H Blog Posts:
