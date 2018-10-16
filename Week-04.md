@@ -15,7 +15,7 @@
 #### Blog Entries + Storyboards w/ sound:
 * Example Student -- [My Great "In the Blink of an Eye Response"](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) + [My Storyboard w/ Sound Project](http://vimeo.com/234530159)
 * Jean [My Storyboard w/ Sound Project](https://vimeo.com/295295216)
-* Brian [In the blink of the Eye Response](https://wordpress.com/post/bnezzy.wordpress.com/421)[Storyboard with Sound Assignment](https://vimeo.com/user60258568/review/295428375/de34ca3653)
+* Brian [In the blink of the Eye Response](https://wordpress.com/post/bnezzy.wordpress.com/421) & [Storyboard with Sound Assignment](https://vimeo.com/user60258568/review/295428375/de34ca3653)
 * Andy
 * Kareem
 * Menggian —-[My Great “ In the blink of the Eye Response”]
