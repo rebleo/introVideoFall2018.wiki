@@ -1,7 +1,9 @@
 #### Week 06 - October 23
-* Critique Classmate Portraits
+* HW Discussion - Murch Text
+* Critique - Storyboards w/ Sound
+* Look at Classmate Portraits
+* Screening - Intro to Narrative Editing: Hitchcock
 * Lecture - Intro to Cinematography - Camera Angle + Movement
-*
 
 #### Exercise - 
 
