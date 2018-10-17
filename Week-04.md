@@ -24,7 +24,7 @@
 * Aksana
 * Kwan Yuk
 * Hoi Wa 
-* Carlos [StoryBoard] https://vimeo.com/user90683448/review/295470627/78dc9afb2f
+* Carlos [StoryBoard](https://vimeo.com/295470627)
 * Sneha [storyboard & sound project] (https://vimeo.com/295312970)+ [response to In the Blink of the Eye] (https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/)
 * Rene 
 * Samuel
