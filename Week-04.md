@@ -18,11 +18,9 @@
 * Brian [In the blink of the Eye Response](https://wordpress.com/post/bnezzy.wordpress.com/421) & [Storyboard with Sound Assignment](https://vimeo.com/user60258568/review/295428375/de34ca3653)
 * Andy
 * Kareem
-* Menggian —-[My Great “ In the blink of the Eye Response”]
-(http://angelagao62.home.blog) +[My storyboard w/Sound Project]
-(https://vimeo.com/295090360)
+* Menggian —-[My Great “ In the blink of the Eye Response”](http://angelagao62.home.blog) + [My storyboard w/Sound Project](https://vimeo.com/295090360)
 * Liela
-* Ian-York Maxam - (Audio Storyboard) https://vimeo.com/user37154442/review/295481688/6902a02010
+* Ian-York Maxam - [Audio Storyboard](https://vimeo.com/295481688)
 * Aksana
 * Kwan Yuk
 * Hoi Wa 
