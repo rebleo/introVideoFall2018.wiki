@@ -23,7 +23,7 @@
 * Ian-York Maxam - [Audio Storyboard](https://vimeo.com/295481688)
 * Aksana
 * Kwan Yuk
-* Hoi Wa - [In the Blink of An Eye](https://rubyyman.wordpress.com/2018/10/19/in-the-blink-of-an-eye/) 
+* Hoi Wa - [In the Blink of An Eye Response](https://rubyyman.wordpress.com/2018/10/19/in-the-blink-of-an-eye/) 
 * Carlos [StoryBoard](https://vimeo.com/295470627)
 * Sneha [storyboard & sound project] (https://vimeo.com/295312970)+ [response to In the Blink of the Eye] (https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/)
 * Rene 
