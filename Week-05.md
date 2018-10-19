@@ -23,7 +23,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Andy
 * Armin
 * Menggian
-* Liela
+* Liela :[https://artsyfartsyliela.wordpress.com/2018/10/19/murch-text-response-part-2/](Murch text response part 2)
 * Aksana
 * Kwan Yuk
 * Hoi Wa
