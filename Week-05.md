@@ -38,4 +38,4 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Jean
 * Caleb
 * Hui Na
-* Xiao
+* Xiao - [B&H Response](https://xxlizzaha.wordpress.com/2018/10/21/bh-response/)
