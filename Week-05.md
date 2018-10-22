@@ -23,7 +23,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Andy
 * Armin
 * Menggian : [B+ H Response](http://angelagao62.home.blog) 
-—-[My Great “ In the blink of the Eye Response”](http://angelagao62.home.blog)
+—-[My Great “ In the blink of the Eye  Response”] ( https://angelagao62.home.blog/2018/10/15/assignment-4/) 
 
 
 
