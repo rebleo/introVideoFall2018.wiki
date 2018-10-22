@@ -22,8 +22,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Brian
 * Andy
 * Armin
-* Menggian:[In the blink of the Eye Response](http://angelagao62.home.blog)
-[B+ H Response](http://angelagao62.home.blog)
+* Menggian:[B+ H Response](http://angelagao62.home.blog)
 * Liela : [Murch text response](https://artsyfartsyliela.wordpress.com/2018/10/19/murch-text-response-part-2/) [B+H response](https://artsyfartsyliela.wordpress.com/2018/10/21/bh-first-time-visit/)
 * Aksana
 * Kwan Yuk
