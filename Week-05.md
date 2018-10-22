@@ -5,7 +5,6 @@
 * Lecture - Intro to Cinematography - Color
 * Screening - Intro to Narrative Editing: Hitchcock
 
-
 [** Class Notes](http://oldobjectsnewideas.com/ive/week5.pdf)
 
 #### Exercise - Video Portraits
