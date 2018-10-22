@@ -22,7 +22,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Brian
 * Andy
 * Armin
-* Menggian : [B+ H Response](http://angelagao62.home.blog) [Murch Text Response (https://angelagao62.home.blog/2018/10/15/assignment-4/)
+* Menggian : [B+ H Response](http://angelagao62.home.blog) 
 
 
 
