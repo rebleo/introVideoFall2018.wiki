@@ -24,6 +24,8 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Armin
 * Menggian : [B+ H Response](http://angelagao62.home.blog) 
 
+[Murch text response]( https://angelagao62.home.blog/2018/10/15/assignment-4/) [B+H response]( http://angelagao62.home.blog)
+
 
 
 * Liela : [Murch text response](https://artsyfartsyliela.wordpress.com/2018/10/19/murch-text-response-part-2/) [B+H response](https://artsyfartsyliela.wordpress.com/2018/10/21/bh-first-time-visit/)
