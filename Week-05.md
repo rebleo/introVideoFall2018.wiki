@@ -36,7 +36,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
  [B+H Response](https://smenon2018.wordpress.com/2018/10/23/bh-visit/) 
 * Rene
 * Chenshuang
-* Jocelyn
+* Jocelyn [Murch Text Response](https://wordpress.com/view/jocelynquito.home.blog) + [B&H](https://wordpress.com/view/jocelynquito.home.blog)
 * Kevin
 * Jean
 * Caleb
