@@ -26,7 +26,8 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 
 
 * Liela : [Murch text response](https://artsyfartsyliela.wordpress.com/2018/10/19/murch-text-response-part-2/) [B+H response](https://artsyfartsyliela.wordpress.com/2018/10/21/bh-first-time-visit/)
-* Aksana
+* Aksana [Murch text response](https://www.anikova.com/blog/in-the-blink-of-an-eye-by-walter-murch/) 
+ [B+H response](https://www.anikova.com/blog/b-h-store/)
 * Kwan Yuk
 * Hoi Wa
 * Ruby
