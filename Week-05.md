@@ -41,8 +41,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Kevin
 * Jean
 * Caleb
-* Hui Na 
-https://huinazheng.wordpress.com/2018/10/23/b-and-h-photo/
-https://huinazheng.wordpress.com/2018/10/23/in-the-blink-of-an-eye-responses/
-https://vimeo.com/296586989
+* Hui Na [B&H Response]https://huinazheng.wordpress.com/2018/10/23/b-and-h-photo/
+[Response to In the blink of the Eye]https://huinazheng.wordpress.com/2018/10/23/in-the-blink-of-an-eye-responses/
+[GroupEdittingAssignment]https://vimeo.com/296586989
 * Xiao - [Response to In the blink of the Eye](https://xxlizzaha.wordpress.com/2018/10/16/response-to-in-the-blink-of-an-eye-and-screenshots/) & [B&H Response](https://xxlizzaha.wordpress.com/2018/10/21/bh-response/) & [Group Portraits Video](https://vimeo.com/296720397)
