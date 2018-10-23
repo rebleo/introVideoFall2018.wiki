@@ -21,7 +21,7 @@
 * Menggian —-[My Great “ In the blink of the Eye Response”](http://angelagao62.home.blog) + [My storyboard w/Sound Project](https://vimeo.com/295090360)
 * Liela :  [story board with audio](https://vimeo.com/295630298)
 * Ian-Yo - rk Maxam - [Audio Storyboard](https://vimeo.com/295481688)
-* Aksana
+* Aksana [Storyboard](https://www.anikova.com/blog/storyboard/)
 * Kwan Yuk
 * Hoi Wa - [In the Blink of An Eye Response](https://rubyyman.wordpress.com/2018/10/19/in-the-blink-of-an-eye/) 
 * Carlos [StoryBoard](https://vimeo.com/295470627)
