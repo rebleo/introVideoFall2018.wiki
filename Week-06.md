@@ -17,6 +17,7 @@
 #### Exercise + HW
 * Set up / access your QC Lynda Account
 * Continuity Editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial. Start going through the footage and organizing it as you linearly edit it together. Your homework this week will be to complete this tutorial. Next week you will have time to assemble and work on your final "How's the Coffee" edit.
+* Watch a film or television show this week. Pick a moment where the editing strikes you. Take screenshots shot, by shot of this scene (no more than 10 images please!) Create a blog post with the images and 1-3 paragraphs using the technical language we've been learning in class to talk about the sequence you selected. 
 
 
 #### Assignment:
