@@ -14,10 +14,10 @@
   * [Chapter 3.2 - Cutting on Action](https://www.lynda.com/Premiere-Pro-tutorials/Cutting-action/112420/118980-4.html?autoplay=true)
   * [Chapter 3.5 - Detailed Dialogue Editing](https://www.lynda.com/Premiere-Pro-tutorials/Smoothing-dialogue/112420/118982-4.html?autoplay=true)
 
-#### Exercise + HW
+#### Exercise + Home Work
 * Set up / access your QC Lynda Account
-* Continuity Editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial. Start going through the footage and organizing it as you linearly edit it together. Your homework this week will be to complete this tutorial. Next week you will have time to assemble and work on your final "How's the Coffee" edit.
-* Watch a film or television show this week. Pick a moment where the editing strikes you. Take screenshots shot-by-shot of this scene (no more than 10 images - camera angles/movements please!) Create a blog post with the images and 1-3 paragraphs using the technical language we've been learning in class to talk about the sequence you selected. 
+* Do: The above continuity editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial. Start going through the footage and organizing it as you linearly edit it together. Work on this tutorial at home this week. Next week you will have about an hour to assemble and work on your final "How's the Coffee" edit. We'll look at a few students work in the second half of class. 
+* [Share](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment): Watch a film or television show this week. Pick a moment where the editing strikes you. Take screenshots shot-by-shot of this scene (no more than 10 images - camera angles/movements please!) Create a blog post with the images and 1-3 paragraphs using the technical language we've been learning in class to talk about the sequence you selected. Post a link to your blog [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment) **by 12pm the day of class**. 
 
 #### Assignment:
 * 
