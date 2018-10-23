@@ -26,7 +26,7 @@
 * Hoi Wa - [In the Blink of An Eye Response](https://rubyyman.wordpress.com/2018/10/19/in-the-blink-of-an-eye/) 
 * Carlos [StoryBoard](https://vimeo.com/295470627)
 * Sneha [storyboard & sound project] (https://vimeo.com/295312970)+ [response to In the Blink of the Eye] (https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/)
-* Rene 
+* Rene [Sound Project](https://vimeo.com/296715904)
 * Samuel
 * Chenshuang
 * Kevin - [My Great "In the Blink of an Eye Response"](https://filmerkev.wordpress.com/2018/10/16/week-4-blog-post/) + [My Storyboard w/ Sound Project](https://vimeo.com/294837557) 
