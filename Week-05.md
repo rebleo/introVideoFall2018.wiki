@@ -41,4 +41,5 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Jean
 * Caleb
 * Hui Na 【https://huinazheng.wordpress.com/2018/10/23/b-and-h-photo/】【https://huinazheng.wordpress.com/2018/10/23/in-the-blink-of-an-eye-responses/】
+【https://vimeo.com/296586989】
 * Xiao - [B&H Response](https://xxlizzaha.wordpress.com/2018/10/21/bh-response/)
