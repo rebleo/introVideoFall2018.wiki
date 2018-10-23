@@ -40,7 +40,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Jocelyn [Murch Text Response](https://wordpress.com/view/jocelynquito.home.blog) + [B&H](https://wordpress.com/view/jocelynquito.home.blog)
 * Kevin - [B&H Response](https://filmerkev.wordpress.com/2018/10/23/week-5-blog-post/)
 * Jean
-* Caleb
+* Caleb - [B&H Response]
 * Hui Na [B&H Response]https://huinazheng.wordpress.com/2018/10/23/b-and-h-photo/
 [Response to In the blink of the Eye]https://huinazheng.wordpress.com/2018/10/23/in-the-blink-of-an-eye-responses/
 [GroupEdittingAssignment]https://vimeo.com/296586989
