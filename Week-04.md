@@ -31,7 +31,7 @@
 * Chenshuang
 * Kevin - [My Great "In the Blink of an Eye Response"](https://filmerkev.wordpress.com/2018/10/16/week-4-blog-post/) + [My Storyboard w/ Sound Project](https://vimeo.com/294837557) 
 * Caleb - [My Storyboard w/ Sound Project](https://youtu.be/vpJKM273sQw)
-* Hui Na - storyboard & Sound project - https://vimeo.com/295311106
+* Hui Na - storyboard & Sound project - https://vimeo.com/296584946
 * Xiao  - [storyboard & sound project1](https://vimeo.com/294589837)+[storyboard & sound project2](https://vimeo.com/294885725)+[Response to In the blink of the Eye](https://xxlizzaha.wordpress.com/2018/10/16/response-to-in-the-blink-of-an-eye-and-screenshots/)
 * Armin Haque http://arminhaque.home.blog/2018/10/16/response-to-munch/
 https://vimeo.com/295471956
