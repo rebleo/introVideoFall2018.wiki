@@ -5,11 +5,15 @@
 * Case Study: Atlanta - Lecture + Screening: Intro to Cinematography - Camera Angle + Movement 
 * Look at Classmate Portraits
 
-#### Resources -
+#### Resources:
 * [QC Lynda Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
-* [Narrative Scene Editing Lynda Tutorial](https://www.lynda.com/Premiere-Pro-tutorials/Welcome/112420/118964-4.html?autoplay=true)
+* [Narrative Scene Editing Lynda Tutorial](https://www.lynda.com/Premiere-Pro-tutorials/Welcome/112420/118964-4.html?autoplay=true) - Full
+  * [Chapter 2.3 Editing for Continuity - 180 Degree Rule](https://www.lynda.com/Premiere-Pro-tutorials/Maintaining-clear-continuity-between-clips/112420/118975-4.html?autoplay=true)
+  * [Chapter 3.1 - Assembling a Rough Cut](https://www.lynda.com/Premiere-Pro-tutorials/Framing-scene-Sequencing-shots-build-rough-cut/112420/118978-4.html?autoplay=true)
+  * [Chapter 3.2 - Cutting on Action](https://www.lynda.com/Premiere-Pro-tutorials/Cutting-action/112420/118980-4.html?autoplay=true)
+  * [Chapter 3.5 - Detailed Dialogue Editing](https://www.lynda.com/Premiere-Pro-tutorials/Smoothing-dialogue/112420/118982-4.html?autoplay=true)
 
-#### Exercise - 
+#### Exercise + HW
 * Set up / access your QC Lynda Account
 * Continuity Editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial. Start going through the footage and organizing it as you linearly edit it together. Your homework this week will be to complete this tutorial. Next week you will have time to assemble and work on your final "How's the Coffee" edit.
 
