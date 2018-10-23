@@ -32,7 +32,7 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 * Ruby
 * Ian 
 * Nacho
-* Sneha [B&H Response](https://smenon2018.wordpress.com/2018/10/23/bh-visit/) 
+* Sneha [Murch text response](https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/) [B&H Response](https://smenon2018.wordpress.com/2018/10/23/bh-visit/) 
 * Rene
 * Chenshuang
 * Jocelyn
