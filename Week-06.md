@@ -2,7 +2,7 @@
 * HW Discussion - B+H Visit
 * HW Discussion - Walter Murch - In the Blink of an Eye
 * Screening - Intro to Narrative Editing: Hitchcock
-* Lecture - Intro to Cinematography - Camera Angle + Movement
+* Case Study: Atlanta - Lecture + Screening: Intro to Cinematography - Camera Angle + Movement 
 * Look at Classmate Portraits
 
 #### Resources -
