@@ -2,8 +2,9 @@
 * HW Discussion - B+H Visit
 * HW Discussion - Walter Murch - In the Blink of an Eye
 * Screening - Intro to Narrative Editing: Hitchcock
-* Case Study: Atlanta - Lecture + Screening: Intro to Cinematography - Camera Angle + Movement 
+* Screening: Lecture + Screening: Intro to Cinematography - Camera Angle + Movement in Atlanta Season 1 Episode 2
 * Look at Classmate Portraits
+* Set up + Work on Lynda Tutorial
 
 #### Resources:
 * [QC Lynda Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
