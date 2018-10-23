@@ -17,6 +17,8 @@ In your portrait pairs/groups create a project folder, upload your footage + imp
 
 #### Video Portraits:
 
+Armin + Kevin [Video Portrait](https://vimeo.com/296743077)
+
 #### B+H Blog Posts:
 * Brian : [B&H Blog Response](https://wordpress.com/read/feeds/46626694/posts/2041575981) & [Video Portrait](https://vimeo.com/296696892)
 * Andy
