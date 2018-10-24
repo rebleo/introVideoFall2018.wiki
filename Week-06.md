@@ -20,4 +20,5 @@
 * [Share](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment): Watch a film or television show this week. Pick a moment where the editing strikes you. Take screenshots shot-by-shot of this scene (no more than 10 images - camera angles/movements please!) Create a blog post with the images and 1-3 paragraphs using the technical language we've been learning in class to talk about the sequence you selected. Post a link to your blog [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment) **by 12pm the day of class**. 
 
 #### Assignment:
+Editing Analysis Blog Posts
 * 
