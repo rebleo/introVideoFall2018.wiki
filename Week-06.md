@@ -16,7 +16,7 @@
 
 #### Exercise + Home Work
 * Set up / access your QC Lynda Account
-* Do: The above continuity editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial. Start going through the footage and organizing it as you linearly edit it together. Work on this tutorial at home this week. Next week you will have about an hour to assemble and work on your final "How's the Coffee" edit. We'll look at a few students work in the second half of class. 
+* Do: The above continuity editing Lynda Exercise. Download the assets for the [above] Lynda Tutorial and create your OWN ADOBE PREMIERE PROJECT (do not use the pre-made project files from Lynda). Start going through the footage and organizing it as you linearly edit it together. Work on this tutorial at home this week. Next week you will have about an hour to assemble and work on your final "How's the Coffee" edit. We'll look at a few students work in the second half of class. 
 * [Share](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment): Watch a film or television show this week. Pick a moment where the editing strikes you. Take screenshots shot-by-shot of this scene (no more than 10 images - camera angles/movements please!) Create a blog post with the images and 1-3 paragraphs using the technical language we've been learning in class to talk about the sequence you selected. Post a link to your blog [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-06#assignment) **by 12pm the day of class**. 
 
 #### Assignment:
