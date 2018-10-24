@@ -6,6 +6,8 @@
 * Look at Classmate Portraits
 * Set up + Work on Lynda Tutorial
 
+[** Class Notes](http://oldobjectsnewideas.com/ive/week6.pdf)
+
 #### Resources:
 * [QC Lynda Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
 * [Narrative Scene Editing Lynda Tutorial](https://www.lynda.com/Premiere-Pro-tutorials/Welcome/112420/118964-4.html?autoplay=true) - Full
