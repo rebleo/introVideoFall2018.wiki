@@ -21,6 +21,8 @@ Armin + Kevin [Video Portrait](https://vimeo.com/296743077)
 
 Brian, Ruby & Jean [Video Portrait](https://vimeo.com/296696892)
 
+Menggian, Sneha, Angela  [Video Portrait, GroupProject](https://vimeo.com/296586989)
+
 #### B+H Blog Posts:
 * Brian : [B&H Blog Response](https://wordpress.com/read/feeds/46626694/posts/2041575981)
 * Andy
@@ -38,7 +40,7 @@ Brian, Ruby & Jean [Video Portrait](https://vimeo.com/296696892)
 * Ian 
 * Nacho
 * Sneha [Murch text response](https://smenon2018.wordpress.com/2018/10/16/in-the-blink-of-an-eye-response-to-pg-13-38/) & 
- [B+H Response](https://smenon2018.wordpress.com/2018/10/23/bh-visit/) 
+ [B+H Response](https://smenon2018.wordpress.com/2018/10/23/bh-visit/) & [Video Portraits](https://vimeo.com/297215258)
 * Rene
 * Chenshuang
 * Jocelyn [Murch Text Response](https://wordpress.com/view/jocelynquito.home.blog) + [B&H](https://wordpress.com/view/jocelynquito.home.blog)
