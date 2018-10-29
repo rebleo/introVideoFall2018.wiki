@@ -24,4 +24,5 @@
 #### Assignment:
 Editing Analysis Blog Posts
 * student 1 
-*
+
+* Liela [screenshots of movie](https://artsyfartsyliela.wordpress.com/2018/10/29/the-kindergarten-teacher/)
