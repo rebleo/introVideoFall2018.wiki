@@ -34,3 +34,5 @@ Editing Analysis Blog Posts
 * MengQian [Screenshots from movie ](https://wordpress.com/view/angelagao62.home.blog)
 
 * Jean [Screenshots](https://jmjeanshim.wordpress.com/2018/10/30/screenshots/)
+
+*Brian [Screenshots from TV Series](https://wordpress.com/post/bnezzy.wordpress.com/427)
