@@ -26,3 +26,4 @@ Editing Analysis Blog Posts
 * student 1 
 
 * Liela [screenshots of movie](https://artsyfartsyliela.wordpress.com/2018/10/29/the-kindergarten-teacher/)
+*Sneha [Screenshots of Show](https://wordpress.com/post/smenon2018.wordpress.com/44)
