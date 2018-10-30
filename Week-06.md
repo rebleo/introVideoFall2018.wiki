@@ -27,4 +27,4 @@ Editing Analysis Blog Posts
 
 * Liela [screenshots of movie](https://artsyfartsyliela.wordpress.com/2018/10/29/the-kindergarten-teacher/)
 
-* Sneha [Screenshots of Show](smenon2018.wordpress.com/2018/10/30/screenshots-of-the-flash/)
+* Sneha [Screenshots of Show](https://wordpress.com/view/smenon2018.wordpress.com)
