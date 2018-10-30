@@ -32,3 +32,5 @@ Editing Analysis Blog Posts
 * Jocelyn [Screenshots from TV](https://jocelynquito.home.blog/2018/10/30/25/)
 
 * MengQian [Screenshots from movie ](https://wordpress.com/view/angelagao62.home.blog)
+
+* Jean [Screenshots] (jmjeanshim.wordpress.com/2018/10/30/screenshots/)
