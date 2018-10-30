@@ -35,4 +35,4 @@ Editing Analysis Blog Posts
 
 * Jean [Screenshots](https://jmjeanshim.wordpress.com/2018/10/30/screenshots/)
 
-*Brian [Screenshots from TV Series](https://wordpress.com/post/bnezzy.wordpress.com/427)
+* Brian [Screenshots from TV Series](https://wordpress.com/post/bnezzy.wordpress.com/427)
