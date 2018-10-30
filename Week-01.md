@@ -21,3 +21,5 @@ http://angelagao62home.wordpress.com
 *Xiao - [Response to Frampton](https://xxlizzaha.wordpress.com/)
 
 * Hoi Wa https://rubyyman.wordpress.com/2018/09/08/a-lecture-by-hollis-frampton/
+
+* Huina - [Response to Frampton] https://huinazheng.wordpress.com/2018/09/04/repose-for-reading-a-lecture-by-hollis-frampton/
