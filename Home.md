@@ -19,6 +19,6 @@ Student Blogs:
 * Kevin [My Blog](https://filmerkev.wordpress.com/author/filmerkev/)
 * Jean Jungmi - [Jean's Blog](https://wordpress.com/posts/jmjeanshim.com)
 * Caleb Yuan [Caleb's Blog](https://calebvideo.wordpress.com)
-* Hui Na Huina's Blog[https://huinazheng.wordpress.com/blog]
+* Hui Na Huina's Blog - https://huinazheng.wordpress.com/blog
 * Xiao
 * Jocelyn
