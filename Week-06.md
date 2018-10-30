@@ -36,4 +36,4 @@ Editing Analysis Blog Posts
 * Jean [Screenshots](https://jmjeanshim.wordpress.com/2018/10/30/screenshots/)
 
 * Brian [Screenshots from TV Series](https://bnezzy.wordpress.com/2018/10/30/what-inspired-me-to-film-bolivian-culture/)
-* Aksana [ Best editing moments](https://www.wix.com/dashboard/f186a9c9-6ed2-4206-80cb-cf3b1648466d/blog/)
+* Aksana [ Best editing moments](https://www.anikova.com/blog/best-editing-moments-city-of-god/)
