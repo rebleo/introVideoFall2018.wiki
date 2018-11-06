@@ -11,3 +11,4 @@
 #### Editing Exercise:
 
 * Caleb [Editing Exercise](https://vimeo.com/299324196)
+* Ian-York Maxam [Editing Exercise](https://vimeo.com/299273654)
