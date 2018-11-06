@@ -1,10 +1,9 @@
 #### Week 08 - November 6
 * Screen + Discuss the How's the Coffee editing assignment
-* Talk + Screening: Documentary vs. Narrative Practices
-*
+* Talk + Screening: Documentary vs. Narrative vs. Experimental Practices
 
-#### Exercise
-* 
+#### Exercise:
+* Writing Dialogue
 
 #### Assignment:
-* 
+* Using a DSLR - Shoot a (short) scripted conversation between two people at 1920 x 1080. Let's say around 3 minutes. You must make use of long, medium, close up + over the shoulder shots. Technical concerns will be white balance, exposure, depth of field. Begin editing the scene together - come next week with your footage to finish your assembled video. 
