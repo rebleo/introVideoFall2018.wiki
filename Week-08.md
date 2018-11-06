@@ -6,4 +6,4 @@
 * Writing Dialogue
 
 #### Assignment:
-* Using a DSLR - Shoot a (short) scripted scene including at least one other person besides yourself. It can be a conversation, or perhaps someone preforming an activity. Let's say around 3 minutes. You must make use of long, medium, close up + over the shoulder shots + shoot at 1920 x 1080 (if possible - again the Canons from Klapper only shoot at 1280 x 720). Technical concerns will be white balance, exposure, depth of field. Begin editing the scene together - come next week with your footage to finish your assembled video. 
+* Using a DSLR - Shoot a (short) scripted scene including at least one other person besides yourself. It can be a conversation, or perhaps someone preforming an activity. Let's say around 2 minutes. You must make use of long, medium, close up + over the shoulder shots + shoot at 1920 x 1080 (if possible - again the Canons from Klapper only shoot at 1280 x 720). Technical concerns will be white balance, exposure, depth of field. Begin editing the scene together - come next week with your footage to finish your assembled video. 
