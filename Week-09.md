@@ -1,10 +1,9 @@
 #### Week 09 - November 13
 * Screening: Video as Design Object
-* After Effects Tutorial?
-*
+* 
 
 #### Exercise:
-* Making Titles 
+* Editing Your Narrative Film
 
 
 #### Assignment:
