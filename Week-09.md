@@ -7,7 +7,9 @@
 
 
 #### Assignment:
-Finish editing your short narrative film. Add titles! Be prepared to screen it during our critique next class. Upload it to vimeo + post a link to it below.
+Finish editing your short narrative film. Add titles! Be prepared to screen it during our critique next class. Upload it to vimeo + post a link to it [below].
+
+#### Narrative Film Assignment:
 *
 *
 *
