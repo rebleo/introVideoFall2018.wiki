@@ -4,8 +4,6 @@
 Student Blogs:
 * Professor Leopold - [My Great Blog](http://introvideo.oldobjectsnewideas.com)
 * Brian - [My Blog](http://bnezzy.wordpress.com/2018/09/04/thoughts-on-hollis-framptons-a-lecture-script/)
-* Andy
-* Kareem
 * Menggian [My blog](http://angelagao62home.wordpress.com/) Response to Hollis Frampton
 * **Liela** 
 * Aksana [Blog](https://www.anikova.com/blog/)
@@ -14,8 +12,6 @@ Student Blogs:
 * Carlos
 * Sneha [Blog](https://smenon2018.wordpress.com/2018/09/03/week-1-assignment-response-toa-lecture-by-hollis-frampton/)
 * Rene [Response to Hollis Frampton](https://goodlookproductions.wordpress.com/2018/09/04/hollis-frampton-on-film-and-features/)
-* Samuel
-* Chenshuang [My blog](https://chenshuangpucom.wordpress.com)
 * Kevin [My Blog](https://filmerkev.wordpress.com/author/filmerkev/)
 * Jean Jungmi - [Jean's Blog](https://wordpress.com/posts/jmjeanshim.com)
 * Caleb Yuan [Caleb's Blog](https://calebvideo.wordpress.com)
