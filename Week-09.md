@@ -10,7 +10,7 @@
 Finish editing your short narrative film. Add titles! Be prepared to screen it during our critique next class. Upload it to vimeo + post a link to it [below](https://github.com/rebleo/introVideoFall2018/wiki/Week-09#narrative-film-assignment).
 
 #### Narrative Film Assignment:
-*
+* Carlos-[Narrative Film](https://vimeo.com/301956505)
 * Jean-[Narrative Film](https://vimeo.com/301872598)
 * Xiao-[Narrative Film](https://vimeo.com/301420118)
 * Sneha-[Narrative Film](https://vimeo.com/301854010)
