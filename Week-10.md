@@ -1,7 +1,6 @@
 #### Week 10 - November 20
 * Screen short narrative films + critique
-* Text w/ AE?
-*
+* Text w/ AE
 
 #### Exercise:
 
