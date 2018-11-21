@@ -1,7 +1,9 @@
 #### Week 10 - November 20
 * Screen short narrative films + critique
-* Screening: Review + Intro tp Special Effects
+* Screening: Review + Intro to Special Effects
+* "Special Effects" w/ Premiere
 * Text w/ AE
+* [Class Notes](http://oldobjectsnewideas.com/ive/week10.pdf)
 
 #### Exercise:
 * Special Effects + Making Titles w/ After Effects
