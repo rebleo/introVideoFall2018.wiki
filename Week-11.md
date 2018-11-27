@@ -1,5 +1,5 @@
 #### Week 11 - November 27
-* Critique - Storyboards + Initial Footage
+* Critique + Final Project Discussion - Storyboards + Initial Footage
 * 
 
 #### Exercise:
