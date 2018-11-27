@@ -4,4 +4,4 @@
 
 
 #### Assignment:
-* Finish your final projects.
+* Finish your final projects. Upload to Vimeo + post before 12pm the day of class next week. 
