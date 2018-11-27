@@ -1,6 +1,6 @@
 #### Week 11 - November 27
 * In Groups of 2 - Discuss Final Project Ideas
-* Critique + Final Project Discussion - Storyboards + Initial Footage
+* Critique + Final Project Discussion - Look at Storyboards + Screen Initial Footage
 * Screening - Video Art + New Media
 
 #### Assignment:
