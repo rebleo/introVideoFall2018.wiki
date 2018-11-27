@@ -2,9 +2,5 @@
 * Critique + Discussion - 2nd Week Footage + Initial Edits
 * Final Project Studio
 
-#### Exercise:
-* 
-
-
 #### Assignment:
 * 
