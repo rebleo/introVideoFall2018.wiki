@@ -1,5 +1,5 @@
 #### Week 13 - December 11
-* Working edits / rough cuts due + discussion
+* Critique - Working edits / rough cuts due + discussion
 * Final Project Studio
 
 
