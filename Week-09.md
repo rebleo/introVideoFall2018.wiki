@@ -19,4 +19,4 @@ Finish editing your short narrative film. Add titles! Be prepared to screen it d
 * Liela [Narrative film](https://drive.google.com/file/d/1MQN8jINRu4k6lRL7vBnEMlYygZRIoZgy/view?usp=sharing)
 * Huina [Narrative film] (https://vimeo.com/302995448)
 * Brian [Narrative film] (https://vimeo.com/303021026)
-* Caleb Yuan [Zen] (https://www.youtube.com/watch?v=Ysyl4C6T7J4&feature=youtu.be)
+* Caleb Yuan [Zen](https://www.youtube.com/watch?v=Ysyl4C6T7J4&feature=youtu.be)
