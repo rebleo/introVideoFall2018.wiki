@@ -5,3 +5,7 @@
 #### [Course Evaluations:](https://shib.qc.cuny.edu/idp/Authn/UserPassword) - Between now + December 18
 #### HW:
 * Keep working on your final. Have a renewed version of your project to screen for next week. Bring materials to edit your film in class. 
+* Come up with AT LEAST three possible titles for your final project. Post them below...
+
+#### Working Titles:
+* Rebecca - 1. untitled, 2. Time in Space 3. The Great Adventure
