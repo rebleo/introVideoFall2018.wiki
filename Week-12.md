@@ -13,4 +13,4 @@
 * MengQian - 1. The OlD Westbury 2. The Beautiful Garden  3. With You in the Garden.
 * Huina - 1. The day that pick up my parents 2. Moment in the airport 3. Happy Moment
 * Rene  - 1. A Day At The Blipstar Labratory 2. Blip to My Lou 3. Untitled 
-* Xiao - 1. Three Senses  2. Time, Life and People 3. Nothing in the spirit
+* Xiao - 1. Three Senses  2. Time, Life and People 3. Nothing in the Spirit
