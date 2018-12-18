@@ -12,3 +12,6 @@
 * Armin (Final Project)(https://youtu.be/pq9NGbMQLFM)
 
 * MengQian-[Final Project](https://youtu.be/cacykwI1phU)
+
+* Huina - [Final Project] https://www.youtube.com/watch?v=7FJRHTnTxU4&feature=youtu.be
+
