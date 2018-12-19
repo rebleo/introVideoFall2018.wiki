@@ -23,3 +23,5 @@
 * Liela - [Final Project](https://youtu.be/tEVXPY48cDg)
 
 * Caleb - [Leo & Leb](https://youtu.be/apiRISu2XMY)
+
+* Aksana- [Persistence]https://vimeo.com/307162302)
