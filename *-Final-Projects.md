@@ -18,6 +18,8 @@
 
 * Huina - [Final Project] https://www.youtube.com/watch?v=7FJRHTnTxU4&feature=youtu.be
 
+* Rene - [ A Day At The Blipstar Lab](https://youtu.be/GLazdKZyyN4)
+
 * Liela - [Final Project](https://youtu.be/tEVXPY48cDg)
 
 * Caleb - [Leo & Leb](https://youtu.be/apiRISu2XMY)
