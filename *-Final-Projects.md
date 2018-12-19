@@ -24,4 +24,4 @@
 
 * Caleb - [Leo & Leb](https://youtu.be/apiRISu2XMY)
 
-* Aksana- [Persistence]https://vimeo.com/307162302)
+* Aksana- [Persistence](https://vimeo.com/307162302)
