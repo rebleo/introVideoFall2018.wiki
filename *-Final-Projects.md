@@ -22,6 +22,6 @@
 
 * Liela - [Final Project](https://youtu.be/tEVXPY48cDg)
 
-* Caleb - [Leo & Leb](https://youtu.be/apiRISu2XMY) ---- FINAL DRAFT: [Leo & Leb](https://youtu.be/PrwHYIX9kQc)
+* Caleb - [Leo & Leb (rough cut)](https://youtu.be/apiRISu2XMY) ---- FINAL DRAFT: [Leo & Leb](https://youtu.be/PrwHYIX9kQc)
 
 * Aksana- [Persistence](https://vimeo.com/307162302)
